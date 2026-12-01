@@ -1,18 +1,29 @@
 
-# Elumalai Pavadai, Ph.D.
+# **Elumalai Pavadai, Ph.D.**
 
-### Computational Drug Discovery & Molecular Machine Learning Scientist
+### Computational Drug Discovery, Protein Modeling and Dynamics, and Molecular Machine Learning Scientist
 
-**Computational Chemistry | Cheminformatics | Molecular AI/ML | Drug Design**
+**Computational Chemistry | Cheminformatics | Molecular AI/ML | Drug Design | Protein Modeling and Dynamics **
 
 Computational drug discovery scientist with 14+ years of industry and academic research experience. I integrate physics-based molecular modeling, cheminformatics, virtual screening, and molecular machine learning to support hit identification, hit-to-lead, and lead optimization.
 
 My work emphasizes rigorous validation, reproducibility, and experimentally actionable predictions.
 
+## Selected Independent Projects
+
+| Project | Technical Focus & Results |
+|---|---|
+| **Boltz-2 Affinity Fine-Tuning** | Target-specific affinity-module adaptation with a frozen structural trunk. Pilot validation MAE decreased from 1.44 to 0.88 log units using 64 training and 16 scaffold-split validation compounds. *Repository release in preparation.* |
+| **Cyclic Peptide Permeability Prediction** | Stereochemistry-aware graph neural networks, scaffold-aware evaluation, conformal uncertainty quantification, and external evaluation on 201 held-out peptides. *Repository release in preparation.* |
+| **[Factor Xa QSAR & GNN Activity Prediction](https://github.com/elumalaipavadai/Factor-Xa-QSAR-GNN-Activity-Prediction)** | Scaffold-aware pKi prediction on 3,695 compounds using ML baselines, GNNs, uncertainty estimation, and active-learning prioritization. Best random forest: test RMSE 0.97 pKi units, R² 0.66, Spearman ρ 0.81. |
+| **[Factor Xa REINVENT4 Generative Design](https://github.com/elumalaipavadai/Factor-Xa-REINVENT4-Generative-Design)** | Transfer learning, target-focused molecular generation, scaffold-aware predictive scoring, and multiparameter compound prioritization. |
+| **[Factor Xa Structure-Based Docking Triage](https://github.com/elumalaipavadai/Factor-Xa-Structure-Based-Docking-Triage)** | Reproducible ligand and receptor preparation, molecular docking, and multi-criteria compound prioritization. Native-ligand redocking RMSD: 0.369 Å. |
+| **[Malarial DHODH QSAR Modeling](https://github.com/elumalaipavadai/Machine-Learning-Driven-QSAR-Modeling-for-Malarial-DHODH-Inhibitors)** | Curated 602 ChEMBL compounds, benchmarked eight ML algorithms across 20+ descriptor sets, and developed a Streamlit IC50 prediction application. |
 
 ## Research & Discovery Highlights
 
 ### Ultra-Large-Scale Virtual Screening, Molecular ML & Drug Discovery
+
 *Akttyva Therapeutics*
 
 - Developed billion-scale cheminformatics and virtual screening workflows integrating molecular filtering, docking, molecular dynamics, molecular ML, and multiparameter compound prioritization.
@@ -20,6 +31,7 @@ My work emphasizes rigorous validation, reproducibility, and experimentally acti
 - Benchmarked Boltz-2, Chai-1, DiffDock, and GNINA against conventional docking, physics-based rescoring, and molecular dynamics to establish fit-for-purpose criteria for drug discovery.
 
 ### Molecular Design, Molecular Glues & Targeted Protein Degradation
+
 *ChemPartner*
 
 - Identified three novel molecular glue candidates through structure-based virtual screening, ternary complex modeling, molecular docking, and molecular dynamics.
@@ -93,18 +105,6 @@ My work emphasizes rigorous validation, reproducibility, and experimentally acti
 
 [Full Publication List — Google Scholar](https://scholar.google.com/citations?user=JOdUTHMAAAAJ)
 
-## Selected Independent Projects
-
-| Project | Technical Focus & Results |
-|---|---|
-| **Boltz-2 Affinity Fine-Tuning** | Target-specific affinity-module adaptation with a frozen structural trunk. Pilot validation MAE decreased from 1.44 to 0.88 log units using 64 training and 16 scaffold-split validation compounds. *Repository release in preparation.* |
-| **Cyclic Peptide Permeability Prediction** | Stereochemistry-aware graph neural networks, scaffold-aware evaluation, conformal uncertainty quantification, and external evaluation on 201 held-out peptides. *Repository release in preparation.* |
-| **[Factor Xa QSAR & GNN Activity Prediction](https://github.com/elumalaipavadai/Factor-Xa-QSAR-GNN-Activity-Prediction)** | Scaffold-aware pKi prediction on 3,695 compounds using ML baselines, GNNs, uncertainty estimation, and active-learning prioritization. Best random forest: test RMSE 0.97 pKi units, R² 0.66, Spearman ρ 0.81. |
-| **[Factor Xa REINVENT4 Generative Design](https://github.com/elumalaipavadai/Factor-Xa-REINVENT4-Generative-Design)** | Transfer learning, target-focused molecular generation, scaffold-aware predictive scoring, and multiparameter compound prioritization. |
-| **[Factor Xa Structure-Based Docking Triage](https://github.com/elumalaipavadai/Factor-Xa-Structure-Based-Docking-Triage)** | Reproducible ligand and receptor preparation, molecular docking, and multi-criteria compound prioritization. Native-ligand redocking RMSD: 0.369 Å. |
-| **[Malarial DHODH QSAR Modeling](https://github.com/elumalaipavadai/Machine-Learning-Driven-QSAR-Modeling-for-Malarial-DHODH-Inhibitors)** | Curated 602 ChEMBL compounds, benchmarked eight ML algorithms across 20+ descriptor sets, and developed a Streamlit IC50 prediction application. |
-
-
 ## Core Expertise
 
 - **Computational Chemistry & Drug Design:** Structure- and ligand-based drug design, pharmacophore modeling, docking, molecular dynamics, MM-GBSA/PBSA rescoring, and lead optimization.
@@ -134,6 +134,6 @@ My work emphasizes rigorous validation, reproducibility, and experimentally acti
 
 ## Connect
 
-I'm eager to collaborate on exciting in computational drug discovery, computational chemistry, cheminformatics, molecular machine learning, and AI for Science. Feel free to connect with me on LinkedIn .
+I welcome opportunities for collaboration in computational drug discovery, computational chemistry, cheminformatics, molecular machine learning, and AI for Science. Feel free to connect with me on LinkedIn .
 
 [LinkedIn](https://www.linkedin.com/in/elumalai-pavadai/) | [Google Scholar](https://scholar.google.com/citations?user=JOdUTHMAAAAJ) | [Email](mailto:elumalai.pavadai.a@gmail.com)
