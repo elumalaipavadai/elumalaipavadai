@@ -55,6 +55,6 @@ My work emphasizes rigorous validation, reproducibility, and experimentally acti
 
 ## Connect
 
-Open to opportunities in computational drug discovery, computational chemistry, cheminformatics, molecular machine learning, and AI for Science.
+I'm eager to collaborate on exciting in computational drug discovery, computational chemistry, cheminformatics, molecular machine learning, and AI for Science. Feel free to connect with me on LinkedIn .
 
 [LinkedIn](https://www.linkedin.com/in/elumalai-pavadai/) | [Google Scholar](https://scholar.google.com/citations?user=JOdUTHMAAAAJ) | [Email](mailto:elumalai.pavadai.a@gmail.com)
