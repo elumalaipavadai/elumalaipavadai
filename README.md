@@ -1,9 +1,10 @@
 
 # **Elumalai Pavadai, Ph.D.**
 
-### Computational Drug Discovery, Protein Modeling and Dynamics, and Molecular Machine Learning Scientist
 
-**Computational Chemistry | Cheminformatics | Molecular AI/ML | Drug Design | Protein Modeling and Dynamics**
+### Computational Drug Discovery & Molecular Machine Learning Scientist
+
+**Computational Chemistry | Cheminformatics | Virtual Screening | Molecular AI/ML | Protein Modeling & Dynamics**
 
 Computational drug discovery scientist with 14+ years of industry and academic research experience. I integrate physics-based molecular modeling, cheminformatics, virtual screening, and molecular machine learning to support hit identification, hit-to-lead, and lead optimization.
 
@@ -18,7 +19,7 @@ My work emphasizes rigorous validation, reproducibility, and experimentally acti
 | **[Factor Xa QSAR & GNN Activity Prediction](https://github.com/elumalaipavadai/Factor-Xa-QSAR-GNN-Activity-Prediction)** | Scaffold-aware pKi prediction on 3,695 compounds using ML baselines, GNNs, uncertainty estimation, and active-learning prioritization. Best random forest: test RMSE 0.97 pKi units, R² 0.66, Spearman ρ 0.81. |
 | **[Factor Xa REINVENT4 Generative Design](https://github.com/elumalaipavadai/Factor-Xa-REINVENT4-Generative-Design)** | Transfer learning, target-focused molecular generation, scaffold-aware predictive scoring, and multiparameter compound prioritization. |
 | **[Factor Xa Structure-Based Docking Triage](https://github.com/elumalaipavadai/Factor-Xa-Structure-Based-Docking-Triage)** | Reproducible ligand and receptor preparation, molecular docking, and multi-criteria compound prioritization. Native-ligand redocking RMSD: 0.369 Å. |
-| **[Malarial DHODH QSAR Modeling](https://github.com/elumalaipavadai/Machine-Learning-Driven-QSAR-Modeling-for-Malarial-DHODH-Inhibitors)** | Curated 602 ChEMBL compounds, benchmarked eight ML algorithms across 20+ descriptor sets, and developed a Streamlit IC50 prediction application. |
+| **[Malarial DHODH QSAR Modeling](https://github.com/elumalaipavadai/Machine-Learning-Driven-QSAR-Modeling-for-Malarial-DHODH-Inhibitors)** | Curated 602 ChEMBL compounds, benchmarked eight ML algorithms across 20+ descriptor sets, and developed a a Streamlit-based IC₅₀ prediction application. |
 
 ## Research & Discovery Highlights
 
@@ -43,9 +44,9 @@ My work emphasizes rigorous validation, reproducibility, and experimentally acti
 ### Antimalarial Drug Discovery, Cheminformatics & Molecular Optimization
 *University of Cape Town*
 
-- Led an international multidisciplinary team to discover a selective *Plasmodium falciparum* DHODH inhibitor with approximately 0.4 µM enzyme IC50 and >250-fold selectivity over human DHODH through pharmacophore modeling and structure-based virtual screening of the NCI chemical library.
+- Led an international multidisciplinary team to discover a selective *Plasmodium falciparum* DHODH inhibitor with an enzyme IC₅₀ of approximately 0.4 µM and >250-fold selectivity over human DHODH through pharmacophore modeling and structure-based virtual screening of the NCI chemical library.
 - Led a project team of two Ph.D. scientists in molecular design using 2D/3D similarity searches, pharmacophore modeling, 3D-QSAR, and combinatorial library design.
-- Identified a fusidic acid derivative with approximately 196-fold improved antiplasmodial activity and four novel steroid-like antiplasmodial compounds with activities ranging from 1.4 to 3.4 µM.
+- Identified a fusidic acid derivative with an approximately **196-fold improvement in antiplasmodial activity** and four novel steroid-like antiplasmodial compounds with activities ranging from 1.4 to 3.4 µM.
 
 **Selected Publications:**
 
@@ -134,6 +135,6 @@ My work emphasizes rigorous validation, reproducibility, and experimentally acti
 
 ## Connect
 
-I welcome opportunities for collaboration in computational drug discovery, computational chemistry, cheminformatics, molecular machine learning, and AI for Science. Feel free to connect with me on LinkedIn .
+I welcome opportunities for collaboration in computational drug discovery, computational chemistry, cheminformatics, molecular machine learning, and AI for Science. Feel free to connect with me on LinkedIn.
 
 [LinkedIn](https://www.linkedin.com/in/elumalai-pavadai/) | [Google Scholar](https://scholar.google.com/citations?user=JOdUTHMAAAAJ) | [Email](mailto:elumalai.pavadai.a@gmail.com)
