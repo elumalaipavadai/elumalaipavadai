@@ -9,15 +9,89 @@ Computational drug discovery scientist with 14+ years of industry and academic r
 
 My work emphasizes rigorous validation, reproducibility, and experimentally actionable predictions.
 
+
 ## Research & Discovery Highlights
 
-- Developed billion-scale cheminformatics and virtual screening workflows integrating chemical library curation, molecular filtering, docking, and multiparameter compound prioritization.
-- Applied structure- and ligand-based drug design, molecular dynamics, and SAR analysis to support experimental compound selection and medicinal chemistry decisions.
-- Identified a 0.4 µM PfDHODH inhibitor with greater than 250-fold selectivity over human DHODH through pharmacophore modeling and structure-based virtual screening.
-- Contributed to structural biology research resulting in two PDB depositions: [7UTI](https://www.rcsb.org/structure/7UTI) and [7UTL](https://www.rcsb.org/structure/7UTL).
+### Ultra-Large-Scale Virtual Screening, Molecular ML & Drug Discovery
+*Akttyva Therapeutics*
 
-## Selected Independent Projects
+- Developed billion-scale cheminformatics and virtual screening workflows integrating molecular filtering, docking, molecular dynamics, molecular ML, and multiparameter compound prioritization.
+- Integrated QSAR, ML-guided virtual screening, physicochemical properties, ADMET/Tox, synthetic accessibility, and structural interaction profiles to support hit identification, hit-to-lead, and lead optimization.
+- Benchmarked Boltz-2, Chai-1, DiffDock, and GNINA against conventional docking, physics-based rescoring, and molecular dynamics to establish fit-for-purpose criteria for drug discovery.
 
+### Molecular Design, Molecular Glues & Targeted Protein Degradation
+*ChemPartner*
+
+- Identified three novel molecular glue candidates through structure-based virtual screening, ternary complex modeling, molecular docking, and molecular dynamics.
+- Integrated cheminformatics, molecular modeling, SAR, predictive approaches, and ADME-aware multiparameter optimization to support oncology lead identification and optimization.
+- Presented molecular glue discovery research targeting the CRBN–CK1α complex at Discovery on Target, Boston.
+
+**Conference Poster:** [Approach to Rational Identification of Lead Molecular Glue Degraders for Casein Kinase 1α](https://chempartner.com/wp-content/uploads/2023/08/Molecular-glue-poster_230831_no-QR.pdf)
+
+### Antimalarial Drug Discovery, Cheminformatics & Molecular Optimization
+*University of Cape Town*
+
+- Led an international multidisciplinary team to discover a selective *Plasmodium falciparum* DHODH inhibitor with approximately 0.4 µM enzyme IC50 and >250-fold selectivity over human DHODH through pharmacophore modeling and structure-based virtual screening of the NCI chemical library.
+- Led a project team of two Ph.D. scientists in molecular design using 2D/3D similarity searches, pharmacophore modeling, 3D-QSAR, and combinatorial library design.
+- Identified a fusidic acid derivative with approximately 196-fold improved antiplasmodial activity and four novel steroid-like antiplasmodial compounds with activities ranging from 1.4 to 3.4 µM.
+
+**Selected Publications:**
+
+- [Discovery of Plasmodium falciparum DHODH Inhibitors by Pharmacophore and Structure-Based Virtual Screening](https://doi.org/10.1021/acs.jcim.5b00680)
+- [3D-QSAR Modeling and Synthesis of New Fusidic Acid Derivatives as Antiplasmodial Agents](https://scholar.google.com/citations?view_op=view_citation&user=JOdUTHMAAAAJ&citation_for_view=JOdUTHMAAAAJ:c1e4I3QdEKYC)
+- [Identification of Steroid-Like Natural Products as Antiplasmodial Agents by 2D and 3D Similarity-Based Virtual Screening](https://scholar.google.com/citations?view_op=view_citation&user=JOdUTHMAAAAJ&citation_for_view=JOdUTHMAAAAJ:D_tqNUsBuKoC)
+
+### Peptide–Receptor Modeling & GPCR Structural Biology
+
+- Applied homology modeling, peptide–receptor docking, and NMR-informed structural modeling to investigate endogenous peptide hormone recognition by cognate G protein-coupled receptors (GPCRs).
+- Collaborated with experimental researchers to characterize peptide conformations, receptor binding modes, and molecular recognition mechanisms.
+
+**Selected Publications:**
+
+- [Red Pigment-Concentrating Hormone–Receptor Interactions: NMR and Modeling Study](https://scholar.google.com/citations?view_op=view_citation&user=JOdUTHMAAAAJ&citation_for_view=JOdUTHMAAAAJ:T_ojBgVMvoEC)
+- [GPCR Homology Modeling and Docking of Its Cognate Peptide Agonist](https://scholar.google.com/citations?view_op=view_citation&user=JOdUTHMAAAAJ&citation_for_view=JOdUTHMAAAAJ:-6RzNnnwWf8C)
+- [Adipokinetic Hormones and Their Cognate Receptor: Peptide Solution Structures and Receptor Binding Models](https://scholar.google.com/citations?view_op=view_citation&user=JOdUTHMAAAAJ&citation_for_view=JOdUTHMAAAAJ:H_jBuBxbQIAC)
+
+### Structural Immunoinformatics & Peptide–MHC Interactions
+
+- Applied computational immunoinformatics to vaccine candidate epitope identification, epitope–allele screening, and structural modeling of peptide–MHC complexes.
+- Contributed to computational investigations of peptide recognition and epitope–allele interactions involving Lassa virus and Marburgvirus.
+
+**Selected Publications:**
+
+- [In-Silico Identification of Vaccine Candidate Epitopes Against Lassa Virus Hemorrhagic Fever](https://scholar.google.com/citations?view_op=view_citation&user=JOdUTHMAAAAJ&citation_for_view=JOdUTHMAAAAJ:hvmnpdAuIbkC)
+- [Immunoinformatic Screening of Marburgvirus Epitopes and Computational Investigations of Epitope–Allele Complexes](https://scholar.google.com/citations?view_op=view_citation&user=JOdUTHMAAAAJ&citation_for_view=JOdUTHMAAAAJ:hQUaER0FWQ4C)
+
+### Protein–Protein Interactions, Cryo-EM & Cardiac Structural Biology
+*Boston University*
+
+- Developed protein–protein docking and all-atom molecular dynamics workflows to elucidate cardiac thin-filament structure, conformational dynamics, protein interfaces, and regulatory mechanisms.
+- Investigated actin–tropomyosin, troponin–tropomyosin, and myosin–thin filament interactions through computational modeling integrated with experimental structural data.
+- Contributed to cryo-EM-informed structural modeling and two Protein Data Bank depositions: [7UTI](https://www.rcsb.org/structure/7UTI) and [7UTL](https://www.rcsb.org/structure/7UTL).
+
+**Selected Publications:**
+
+- [Modeling Human Cardiac Thin Filament Structures](https://doi.org/10.3389/fphys.2022.932333)
+- [Protein–Protein Docking Reveals Dynamic Interactions of Tropomyosin on Actin Filaments](https://scholar.google.com/citations?view_op=view_citation&user=JOdUTHMAAAAJ&citation_for_view=JOdUTHMAAAAJ:mel-f30kHHgC)
+- [Docking Troponin T onto the Tropomyosin Overlapping Domain of Thin Filaments](https://scholar.google.com/citations?view_op=view_citation&user=JOdUTHMAAAAJ&citation_for_view=JOdUTHMAAAAJ:4aZ_i-5WJEQC)
+- [Cryo-EM and Molecular Docking Shows Myosin Loop 4 Contacts Actin and Tropomyosin on Thin Filaments](https://scholar.google.com/citations?view_op=view_citation&user=JOdUTHMAAAAJ&citation_for_view=JOdUTHMAAAAJ:s9ia6_kGH2AC)
+- [C-terminal Troponin-I Residues Trap Tropomyosin in the Muscle Thin Filament Blocked-State](https://scholar.google.com/citations?view_op=view_citation&user=JOdUTHMAAAAJ&citation_for_view=JOdUTHMAAAAJ:hGdtkIFZdKAC)
+
+### Molecular Dynamics, Computational Biophysics & Macromolecular Assembly
+*Florida International University*
+
+- Developed all-atom molecular dynamics and structural modeling workflows to investigate macromolecular assemblies, protein–protein interfaces, conformational flexibility, and peptide–membrane interactions.
+- Investigated Ebola virus VP40 matrix assembly, protein interaction mechanisms, membrane pore formation, and ion selectivity.
+- Secured 5,000 GPU computing hours as Principal Investigator through the NSF XSEDE program to support high-performance molecular simulation research.
+
+**Selected Publications:**
+
+- [A Cylindrical Assembly Model and Dynamics of the Ebola Virus VP40 Structural Matrix](https://scholar.google.com/citations?view_op=view_citation&user=JOdUTHMAAAAJ&citation_for_view=JOdUTHMAAAAJ:__bU50VfleQC)
+- [Conformational Flexibility of the Protein–Protein Interfaces of the Ebola Virus VP40 Structural Matrix Filament](https://scholar.google.com/citations?view_op=view_citation&user=JOdUTHMAAAAJ&citation_for_view=JOdUTHMAAAAJ:KWzIFqRkAKkC)
+- [Ebola Virus Protein VP40 Binding to Sec24c for Transport to the Plasma Membrane](https://scholar.google.com/citations?view_op=view_citation&user=JOdUTHMAAAAJ&citation_for_view=JOdUTHMAAAAJ:BmWJbWwHJAwC)
+- [Membrane Pore Formation and Ion Selectivity of the Ebola Virus Delta Peptide](https://scholar.google.com/citations?view_op=view_citation&user=JOdUTHMAAAAJ&citation_for_view=JOdUTHMAAAAJ:CNPyR2KL9-0C)
+
+[Full Publication List — Google Scholar](https://scholar.google.com/citations?user=JOdUTHMAAAAJ)
 
 ## Selected Independent Projects
 
