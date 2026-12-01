@@ -18,13 +18,18 @@ My work emphasizes rigorous validation, reproducibility, and experimentally acti
 
 ## Selected Independent Projects
 
+
+## Selected Independent Projects
+
 | Project | Technical Focus & Results |
 |---|---|
-| **Boltz-2 Affinity Fine-Tuning** | Factor Xa pilot study with a frozen structural trunk and target-specific affinity-module adaptation. Validation MAE decreased from 1.44 to 0.88 log units using 64 training and 16 scaffold-split validation compounds. *Repository release in preparation.*  |
-| **Cyclic Peptide Permeability Prediction** | Stereochemistry-aware graph neural networks, scaffold-aware evaluation, conformal uncertainty quantification, and external evaluation on 201 held-out peptides. *Repository release in preparation.*  |
-| **Factor Xa Molecular Design Portfolio** | QSAR/GNN benchmarking on 3,695 compounds, REINVENT4 transfer learning, and multiparameter scoring. Best random forest: test RMSE 0.97 pKi units, R² 0.66, Spearman correlation 0.81. |
-| **[Factor Xa Structure-Based Docking Triage](https://github.com/elumalaipavadai/Factor-Xa-Structure-Based-Docking-Triage)** | Reproducible ligand and receptor preparation, docking, and multi-criteria prioritization. Native-ligand redocking RMSD: 0.369 Å. |
+| **Boltz-2 Affinity Fine-Tuning** | Target-specific affinity-module adaptation with a frozen structural trunk. Pilot validation MAE decreased from 1.44 to 0.88 log units using 64 training and 16 scaffold-split validation compounds. *Repository release in preparation.* |
+| **Cyclic Peptide Permeability Prediction** | Stereochemistry-aware graph neural networks, scaffold-aware evaluation, conformal uncertainty quantification, and external evaluation on 201 held-out peptides. *Repository release in preparation.* |
+| **[Factor Xa QSAR & GNN Activity Prediction](https://github.com/elumalaipavadai/Factor-Xa-QSAR-GNN-Activity-Prediction)** | Scaffold-aware pKi prediction on 3,695 compounds using ML baselines, GNNs, uncertainty estimation, and active-learning prioritization. Best random forest: test RMSE 0.97 pKi units, R² 0.66, Spearman ρ 0.81. |
+| **[Factor Xa REINVENT4 Generative Design](https://github.com/elumalaipavadai/Factor-Xa-REINVENT4-Generative-Design)** | Transfer learning, target-focused molecular generation, scaffold-aware predictive scoring, and multiparameter compound prioritization. |
+| **[Factor Xa Structure-Based Docking Triage](https://github.com/elumalaipavadai/Factor-Xa-Structure-Based-Docking-Triage)** | Reproducible ligand and receptor preparation, molecular docking, and multi-criteria compound prioritization. Native-ligand redocking RMSD: 0.369 Å. |
 | **[Malarial DHODH QSAR Modeling](https://github.com/elumalaipavadai/Machine-Learning-Driven-QSAR-Modeling-for-Malarial-DHODH-Inhibitors)** | Curated 602 ChEMBL compounds, benchmarked eight ML algorithms across 20+ descriptor sets, and developed a Streamlit IC50 prediction application. |
+
 
 ## Core Expertise
 
