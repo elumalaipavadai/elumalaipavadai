@@ -1,27 +1,60 @@
 
-# **Elumalai Pavadai, Ph.D.**
+# Elumalai Pavadai, Ph.D.
 
-### __Expertise: Computational Chemistry | Drug Design | Cheminformatics | Artificial Intelligence/Machine Learning | Bioinformatics | Computational Biophysics | Data Science | Scientific Programming__
+### Computational Drug Discovery & Molecular Machine Learning Scientist
 
-Results-oriented Computational Drug Discovery Scientist with 10+ years of experience in leveraging computational approaches to accelerate the drug discovery process. Proven track record in applying computational chemistry, cheminformatics, and machine learning, Bioinformatics techniques to identify promising drug candidates and optimize lead compounds. Passionate about utilizing cutting-edge technologies to tackle complex challenges in drug discovery and development
+**Computational Chemistry | Cheminformatics | Molecular AI/ML | Drug Design**
 
-### __Skills and Proficiencies__
+Computational drug discovery scientist with 14+ years of industry and academic research experience. I integrate physics-based molecular modeling, cheminformatics, virtual screening, and molecular machine learning to support hit identification, hit-to-lead, and lead optimization.
 
-Computational Chemistry: Extensive experience in molecular modeling, dockings, simulations, ligand and strcuture-based drug discovery approaches. Proficient in utilizing various software packages such as Schrödinger, MOE, Discovery Studio, etc.
+My work emphasizes rigorous validation, reproducibility, and experimentally actionable predictions.
 
-Cheminformatics: Expertise in QSAR modeling, virtual screening, chemical space analysis, and molecular descriptor calculation. Strong understanding of chemical databases and data mining techniques.
+## Research & Discovery Highlights
 
-Machine Learning: Skilled in applying machine learning algorithms (e.g., random forests, support vector machines, neural networks) to predict molecular properties, build predictive models, and guide drug design decisions.
+- Developed billion-scale cheminformatics and virtual screening workflows integrating chemical library curation, molecular filtering, docking, and multiparameter compound prioritization.
+- Applied structure- and ligand-based drug design, molecular dynamics, and SAR analysis to support experimental compound selection and medicinal chemistry decisions.
+- Identified a 0.4 µM PfDHODH inhibitor with greater than 250-fold selectivity over human DHODH through pharmacophore modeling and structure-based virtual screening.
+- Contributed to structural biology research resulting in two PDB depositions: [7UTI](https://www.rcsb.org/structure/7UTI) and [7UTL](https://www.rcsb.org/structure/7UTL).
 
-Data Analysis and Visualization: Adept at processing and analyzing large-scale biological and chemical datasets. Proficient in data visualization tools like matplotlib, plotly, seaborn to communicate findings effectively.
+## Selected Independent Projects
 
-Scientific Programming: Fluent in Python,and Bash scripting for automating tasks, developing workflows, and analyzing data. Experience with cloud computing environments and high-performance computing clusters.
+| Project | Technical Focus & Results |
+|---|---|
+| **Boltz-2 Affinity Fine-Tuning** | Factor Xa pilot study with a frozen structural trunk and target-specific affinity-module adaptation. Validation MAE decreased from 1.44 to 0.88 log units using 64 training and 16 scaffold-split validation compounds. *Repository release in preparation.*  |
+| **Cyclic Peptide Permeability Prediction** | Stereochemistry-aware graph neural networks, scaffold-aware evaluation, conformal uncertainty quantification, and external evaluation on 201 held-out peptides. *Repository release in preparation.*  |
+| **Factor Xa Molecular Design Portfolio** | QSAR/GNN benchmarking on 3,695 compounds, REINVENT4 transfer learning, and multiparameter scoring. Best random forest: test RMSE 0.97 pKi units, R² 0.66, Spearman correlation 0.81. |
+| **[Factor Xa Structure-Based Docking Triage](https://github.com/elumalaipavadai/Factor-Xa-Structure-Based-Docking-Triage)** | Reproducible ligand and receptor preparation, docking, and multi-criteria prioritization. Native-ligand redocking RMSD: 0.369 Å. |
+| **[Malarial DHODH QSAR Modeling](https://github.com/elumalaipavadai/Machine-Learning-Driven-QSAR-Modeling-for-Malarial-DHODH-Inhibitors)** | Curated 602 ChEMBL compounds, benchmarked eight ML algorithms across 20+ descriptor sets, and developed a Streamlit IC50 prediction application. |
 
-### __Publicaions:__
+## Core Expertise
 
-You can find my publications on Google Scholar https://scholar.google.co.za/citations?user=JOdUTHMAAAAJ&hl=en
+- **Computational Chemistry & Drug Design:** Structure- and ligand-based drug design, pharmacophore modeling, docking, molecular dynamics, MM-GBSA/PBSA rescoring, and lead optimization.
 
-### __Let's Connect!__
+- **Cheminformatics & Virtual Screening:** Chemical standardization, large-scale library screening, chemical space analysis, SAR, ADMET/Tox triage, and multiparameter optimization.
 
-I'm eager to collaborate on exciting drug discovery projects. Feel free to connect with me on LinkedIn https://www.linkedin.com/in/elumalai-pavadai/
+- **Molecular AI/ML:** QSAR, graph neural networks, biomolecular foundation models, generative molecular design, low-data learning, uncertainty quantification, and rigorous model evaluation.
 
+- **Structural Bioinformatics & Scientific Computing:** Protein structure and interaction analysis, binding-site prediction, reproducible Python workflows, scientific application development, and GPU/HPC computing.
+
+## Technical Stack
+
+| Domain | Tools & Technologies |
+|---|---|
+| **Cheminformatics** | RDKit, Datamol, KNIME |
+| **Machine Learning & Deep Learning** | scikit-learn, XGBoost, LightGBM, CatBoost, PyTorch, PyTorch Lightning, PyTorch Geometric |
+| **Molecular AI & Generative Design** | Boltz-2, Chai-1, AlphaFold, DiffDock, GNINA, REINVENT4 |
+| **Computational Chemistry & Docking** | Schrödinger, MOE, Discovery Studio, Uni-Dock, AutoDock Vina |
+| **Molecular Dynamics & Structural Analysis** | GROMACS, PyMOL, ChimeraX, VMD, PLIP, P2Rank, fpocket |
+| **Scientific Programming & Data Science** | Python, Bash, Linux, Git, NumPy, pandas, SciPy, Matplotlib, Streamlit |
+| **Chemical & Structural Databases** | ChEMBL, ZINC22, Enamine REAL, PDB |
+| **High-Performance Computing** | CUDA-enabled GPU computing, HPC, parallel processing |
+
+## Publications & Research Impact
+
+**30+ peer-reviewed publications | 850+ citations | h-index: 18 | 2 PDB depositions**
+
+## Connect
+
+Open to opportunities in computational drug discovery, computational chemistry, cheminformatics, molecular machine learning, and AI for Science.
+
+[LinkedIn](https://www.linkedin.com/in/elumalai-pavadai/) | [Google Scholar](https://scholar.google.com/citations?user=JOdUTHMAAAAJ) | [Email](mailto:elumalai.pavadai.a@gmail.com)
