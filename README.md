@@ -3,7 +3,7 @@
 
 ### Computational Drug Discovery, Protein Modeling and Dynamics, and Molecular Machine Learning Scientist
 
-**Computational Chemistry | Cheminformatics | Molecular AI/ML | Drug Design | Protein Modeling and Dynamics **
+**Computational Chemistry | Cheminformatics | Molecular AI/ML | Drug Design | Protein Modeling and Dynamics**
 
 Computational drug discovery scientist with 14+ years of industry and academic research experience. I integrate physics-based molecular modeling, cheminformatics, virtual screening, and molecular machine learning to support hit identification, hit-to-lead, and lead optimization.
 
